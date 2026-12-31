@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crops | KrishiInfo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">KrishiInfo</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Home</a>
+      <a href="crops.html" aria-current="page">Crops</a>
+      <a href="tips.html">Farming tips</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="crops">
+      <h2>Crop information</h2>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search a crop" aria-label="Search a crop">
+        <select id="season" aria-label="Filter by season">
+          <option value="All">All seasons</option>
+          <option>Kharif</option>
+          <option>Rabi</option>
+          <option>Annual</option>
+        </select>
+      </div>
+      <div id="cropList" class="grid"></div>
+      <p id="empty" hidden>No crop matches. Try another name or season.</p>
+    </section>
+  </main>
+
+  <footer>Built by Bhagyashri Pawar. Information is general; confirm with your local agriculture office.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

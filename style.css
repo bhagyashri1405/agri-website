@@ -1,0 +1,36 @@
+:root { --leaf:#1f5c3a; --soil:#4a3224; --grain:#e8b23a; --bg:#f6f8f3; --ink:#1c241e; --card:#fff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+header { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 14px 6%; background: var(--leaf); }
+header a { color: #fff; text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: 700; }
+nav { display: flex; gap: 24px; }
+#menuBtn { display: none; background: none; border: 1px solid #fff; color: #fff; padding: 6px 12px; }
+.hero { padding: 80px 6% 90px; color: #fff; background: repeating-linear-gradient(170deg, var(--soil) 0 28px, #5b3f2e 28px 56px); }
+.hero h1 { font-family: Georgia, serif; font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.15; max-width: 16ch; }
+.hero p { margin: 16px 0 24px; }
+.button { display: inline-block; background: var(--grain); color: var(--ink); border: 0; border-radius: 4px; padding: 10px 20px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+section:not(.hero) { padding: 48px 6%; }
+h2 { color: var(--leaf); font-family: Georgia, serif; margin-bottom: 20px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+input, select, textarea { font: inherit; padding: 9px; border: 1px solid #b7c2b4; border-radius: 4px; width: 100%; }
+.controls input, .controls select { max-width: 260px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background: var(--card); border-top: 5px solid var(--grain); padding: 18px; }
+.card h3 { color: var(--leaf); }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+a { color: var(--leaf); }
+form { display: grid; gap: 14px; max-width: 480px; }
+footer { background: var(--soil); color: #fff; padding: 24px 6%; }
+@media (max-width: 650px) {
+  #menuBtn { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; gap: 10px; padding-top: 12px; }
+  nav.open { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--grain); }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+header { flex-shrink: 0; }
